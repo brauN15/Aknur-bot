@@ -10,8 +10,9 @@ from telebot.types import (
 )
 from datetime import datetime
 
-BOT_TOKEN = "8631804173:AAFE3R6DOygmWf-z0f--Sq77EFeckU6VTKU"
-ADMIN_ID  = 8000711143
+import os
+BOT_TOKEN = os.environ.get("8631804173:AAFE3R6DOygmWf-z0f--Sq77EFeckU6VTKU")
+ADMIN_ID  = int(os.environ.("8000711143"))
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
